@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="URLSessionUserDefaultsPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Digite um CEP (Apenas Números)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="MCX-40-7lN">
+                                <rect key="frame" x="16" y="109" width="256" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uYO-cO-Zh5">
+                                <rect key="frame" x="277" y="108" width="100" height="32.666666666666657"/>
+                                <color key="backgroundColor" red="0.57647061349999995" green="0.92156863209999995" blue="0.52156865600000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="100" id="wdH-v2-b6Q"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="Pesquisar">
+                                            <attributes>
+                                                <font key="NSFont" size="16" name="Helvetica"/>
+                                                <font key="NSOriginalFont" size="12" name="Helvetica"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="searchButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="TOm-B8-XU1"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Logradouro:" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" minimumFontSize="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="wn6-ZS-7br">
+                                <rect key="frame" x="16" y="193" width="361" height="20.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Localidade/UF:" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" minimumFontSize="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="kEP-bJ-M3U">
+                                <rect key="frame" x="16" y="221.33333333333334" width="361" height="20.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="DDD:" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" minimumFontSize="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="emK-hZ-m76">
+                                <rect key="frame" x="16" y="278" width="361" height="20.333333333333314"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Bairro:" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" minimumFontSize="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="dFg-do-m8i">
+                                <rect key="frame" x="16" y="249.66666666666666" width="361" height="20.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="emK-hZ-m76" secondAttribute="trailing" constant="16" id="37C-3e-bTX"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="kEP-bJ-M3U" secondAttribute="trailing" constant="16" id="5sS-CF-rp0"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="wn6-ZS-7br" secondAttribute="trailing" constant="16" id="64p-gm-7Wm"/>
+                            <constraint firstItem="MCX-40-7lN" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="7Za-sN-a82"/>
+                            <constraint firstItem="kEP-bJ-M3U" firstAttribute="top" secondItem="wn6-ZS-7br" secondAttribute="bottom" constant="8" id="EnR-6F-vlF"/>
+                            <constraint firstItem="emK-hZ-m76" firstAttribute="top" secondItem="dFg-do-m8i" secondAttribute="bottom" constant="8" id="Uak-TF-JDN"/>
+                            <constraint firstItem="uYO-cO-Zh5" firstAttribute="leading" secondItem="MCX-40-7lN" secondAttribute="trailing" constant="5" id="YE3-ZR-c5q"/>
+                            <constraint firstItem="dFg-do-m8i" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="bsw-RA-FSF"/>
+                            <constraint firstItem="wn6-ZS-7br" firstAttribute="top" secondItem="MCX-40-7lN" secondAttribute="bottom" constant="50" id="chv-s0-SnI"/>
+                            <constraint firstItem="MCX-40-7lN" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="50" id="i4x-n7-xJW"/>
+                            <constraint firstItem="dFg-do-m8i" firstAttribute="top" secondItem="kEP-bJ-M3U" secondAttribute="bottom" constant="8" id="itb-V7-HWk"/>
+                            <constraint firstItem="kEP-bJ-M3U" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="leG-vB-zmY"/>
+                            <constraint firstItem="wn6-ZS-7br" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="mnS-aS-zVB"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="uYO-cO-Zh5" secondAttribute="trailing" constant="16" id="qUn-Tj-qyV"/>
+                            <constraint firstItem="emK-hZ-m76" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="qgC-iw-sH5"/>
+                            <constraint firstItem="uYO-cO-Zh5" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="108" id="ryS-tE-hd7"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="dFg-do-m8i" secondAttribute="trailing" constant="16" id="xFB-FU-FF8"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="buttonSearch" destination="uYO-cO-Zh5" id="WCN-IC-fFu"/>
+                        <outlet property="labelDDD" destination="emK-hZ-m76" id="BeL-gT-UNK"/>
+                        <outlet property="labelLocality" destination="kEP-bJ-M3U" id="K8i-Bx-l3n"/>
+                        <outlet property="labelNeighborhood" destination="dFg-do-m8i" id="rdO-At-ACf"/>
+                        <outlet property="labelPublicPlace" destination="wn6-ZS-7br" id="S1b-93-h2T"/>
+                        <outlet property="textFieldZipCode" destination="MCX-40-7lN" id="u62-mP-5NI"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="113" y="-2"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
